@@ -24,3 +24,19 @@ cd ~/NVIDIA_CUDA-10.0_Samples/bin/x86_64/linux/release
 ./deviceQuery
 
 ```
+Result = PASSED, then CUDA has been installed. If you reached this step,cuda installation is ok.
+install cudnn samples:
+```
+sudo dpkg -i libcudnn7-doc_7.5.0.56-1+cuda10.0_amd64.deb
+cp -r /usr/scr/cudnn_samples_v7 $HOME
+make clean && make
+```
+in the case of error:
+Open the file:
+/usr/include/cudnn.h
+
+And change the line:
+#include “driver_types.h”
+
+to:
+#include <driver_types.h>
