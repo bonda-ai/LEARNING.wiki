@@ -78,4 +78,4 @@ to:
 
 if error like this
 ./mnistCUDNN: error while loading shared libraries: libcudart.so.10.0: cannot open shared object file: No such file or directory
-cuda path is not set do POST-INSTALL set coda path
+cuda path is not set do POST-INSTALL set cuda path
