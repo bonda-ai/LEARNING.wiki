@@ -6,7 +6,8 @@ sudo apt-get update
 sudo apt-get install nvidia-driver-410
 ```
 download these files:
-
+```
 cuda_10.0.130_410.48_linux.run
 libcudnn7_7.5.0.56-1+cuda10.0_amd64.deb
 libcudnn7-dev_7.5.0.56-1+cuda10.0_amd64
+```
