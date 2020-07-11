@@ -1,3 +1,8 @@
+check graphic card:
+```
+ lspci | grep -i nvidia
+```
+
 you have to install driver 410 for nvidia graphic card:
 
 ```
@@ -10,4 +15,12 @@ download these files:
 cuda_10.0.130_410.48_linux.run
 libcudnn7_7.5.0.56-1+cuda10.0_amd64.deb
 libcudnn7-dev_7.5.0.56-1+cuda10.0_amd64
+```
+make and run cuda samples:
+```
+cd ~/NVIDIA_CUDA-10.0_Samples
+make
+cd ~/NVIDIA_CUDA-10.0_Samples/bin/x86_64/linux/release
+./deviceQuery
+
 ```
