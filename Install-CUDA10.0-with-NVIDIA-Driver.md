@@ -64,7 +64,10 @@ install cudnn samples:
 ```
 sudo dpkg -i libcudnn7-doc_7.5.0.56-1+cuda10.0_amd64.deb
 cp -r /usr/scr/cudnn_samples_v7 $HOME
+cd $HOME/cudnn_samples_v7
+cd <mnist foldr>
 make clean && make
+./<mnist binary>
 ```
 in the case of error:
 Open the file:
