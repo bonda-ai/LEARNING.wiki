@@ -16,6 +16,41 @@ cuda_10.0.130_410.48_linux.run
 libcudnn7_7.5.0.56-1+cuda10.0_amd64.deb
 libcudnn7-dev_7.5.0.56-1+cuda10.0_amd64
 ```
+inatLL CUDA
+```
+    sudo chmod +x  cuda_10.0.130_410.48_linux.run
+    sudo ./cuda_10.0.130_410.48_linux.run
+```
+    
+POST-INSTALL
+```
+    export CUDA_HOME=/usr/local/cuda-10.0
+    export LD_LIBRARY_PATH=${CUDA_HOME}/lib64:$LD_LIBRARY_PATH
+
+    PATH=${CUDA_HOME}/bin:${PATH}
+    export PATH
+```
+    #make .conf file,Add following lines to the file and save it:
+```
+    sudo nano /etc/ld.so.conf.d/cuda.conf
+
+    /usr/local/cuda/lib64
+    /usr/local/cuda/lib
+```
+    #Run ldconfig:
+
+    sudo ldconfig
+    (CUDNN INSTALL)
+
+    #First, get the CUDNN stuff from NVIDIA. https://developer.nvidia.com/cuDNN.Then
+```
+    tar -xzvf cudnn-X.Y.tgz
+    cd cudnn-X.Y/cuda
+    sudo cp -r * /usr/local/cuda-8.0
+    sudo ldconfig
+
+```
+
 make and run cuda samples:
 ```
 cd ~/NVIDIA_CUDA-10.0_Samples
