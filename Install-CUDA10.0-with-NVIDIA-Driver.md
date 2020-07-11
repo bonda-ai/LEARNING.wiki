@@ -22,7 +22,7 @@ inatLL CUDA
     sudo ./cuda_10.0.130_410.48_linux.run
 ```
     
-POST-INSTALL
+POST-INSTALL set coda path
 ```
     export CUDA_HOME=/usr/local/cuda-10.0
     export LD_LIBRARY_PATH=${CUDA_HOME}/lib64:$LD_LIBRARY_PATH
@@ -75,3 +75,7 @@ And change the line:
 
 to:
 #include <driver_types.h>
+
+if error like this
+./mnistCUDNN: error while loading shared libraries: libcudart.so.10.0: cannot open shared object file: No such file or directory
+cuda path is not set do POST-INSTALL set coda path
