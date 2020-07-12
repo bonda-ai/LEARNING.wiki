@@ -55,7 +55,8 @@ make and run cuda samples:
 ```
 cd ~/NVIDIA_CUDA-10.0_Samples
 make
-###need to restart the computer
+
+###need to restart the computer###
 
 cd ~/NVIDIA_CUDA-10.0_Samples/bin/x86_64/linux/release
 ./deviceQuery
