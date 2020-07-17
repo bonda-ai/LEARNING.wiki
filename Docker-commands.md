@@ -4,7 +4,7 @@ sudo docker images
 ```
 run container 
 ```
-sudo docker run -it mozilla 
+sudo docker run  mozilla 
 ```
 run docker interactive with terminal
 ```
