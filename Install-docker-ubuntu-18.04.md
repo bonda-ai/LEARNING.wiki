@@ -23,7 +23,11 @@ run container :
 docker run --runtime=nvidia --rm nvidia/cuda nvidia-smi
 ```
 useful links:
-https://github.com/NVIDIA/nvidia-docker
-https://chunml.github.io/ChunML.github.io/project/Installing-NVIDIA-Docker-On-Ubuntu-16.04/
-https://www.sicara.ai/blog/2017-11-28-set-tensorflow-docker-gpu
-https://github.com/NVIDIA/nvidia-docker/issues/1186
+
+<https://github.com/NVIDIA/nvidia-docker>
+
+<https://chunml.github.io/ChunML.github.io/project/Installing-NVIDIA-Docker-On-Ubuntu-16.04>
+
+<https://www.sicara.ai/blog/2017-11-28-set-tensorflow-docker-gpu>
+
+<https://github.com/NVIDIA/nvidia-docker/issues/1186>
