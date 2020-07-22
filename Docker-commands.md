@@ -24,3 +24,7 @@ mount external address to /srv in docker storage:
 ```
 sudo docker run  -it --mount type=bind,source=/home/usr/Desktop/app,target=/srv  mozilla
 ```
+run multiple terminal with same container
+```
+docker exec -it <container> bash
+```
