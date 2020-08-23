@@ -55,4 +55,19 @@ If you are on Ubuntu 14.04-15.10, use `docker.io` instead:
 ```console
 $ sudo service docker.io restart
 ```
+##### 4. save changes to a new image
+
+```console
+$ sudo docker commit [container_id] [new_image_name]
+```
+##### 5. save docker image
+
+```console
+$ sudo docker save myimage:latest | gzip > myimage_latest.tar.gz
+```
+##### 6. run your own new image
+
+```console
+$ sudo nvidia-docker run -it myimage:latest
+```
 
