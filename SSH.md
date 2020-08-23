@@ -12,7 +12,7 @@ $ sudo systemctl status ssh  // or //  sudo service ssh status
 ##### allow others to connect to you:
 
 ```console
-$ sudo ufw allow ssh:
+$ sudo ufw allow ssh
 ```
 ##### connect to remote host
 
