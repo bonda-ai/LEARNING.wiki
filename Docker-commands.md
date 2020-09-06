@@ -30,6 +30,8 @@ docker exec -it <container> bash
 ```
 run with gui support
 ```
+xhost local:root
+
 sudo docker run  -it -e DISPLAY=$DISPLAY  -v /tmp/.X11-unix:/tmp/.X11-unix:rw --mount type=bind,source=/home/usr/Desktop/app,target=/srv  mozilla 
 ```
 # Run Docker commands without sudo
