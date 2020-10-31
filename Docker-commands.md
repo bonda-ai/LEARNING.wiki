@@ -34,6 +34,10 @@ xhost local:root
 
 sudo docker run  -it -e DISPLAY=$DISPLAY  -v /tmp/.X11-unix:/tmp/.X11-unix:rw --mount type=bind,source=/home/usr/Desktop/app,target=/srv  mozilla 
 ```
+resize shared memory 
+```
+--shm-size 8G
+```
 make docker image from docker file wuth custom image name
 ```
 mkdir dockerdir
