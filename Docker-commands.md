@@ -21,7 +21,10 @@ loading image:
 docker load < busybox.tar.gz
 ```
 mount external address to /srv in docker storage:
+
+--mount type=bind,source=$HOME,target=/mounted
 ```
+
 sudo docker run  -it --mount type=bind,source=/home/usr/Desktop/app,target=/srv  mozilla
 ```
 run multiple terminal with same container
